@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 428" width="1020" height="428" role="img" aria-labelledby="title desc">
+<title id="title">KernelBench 正确率随 GRPO 训练步数的变化</title>
+<desc id="desc">198 道题中，SFT 起点解出 67 道，第 80 步解出 113 道。</desc>
+<rect width="1020" height="428" rx="16" fill="#f8fafc"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#475569">
+<text x="40" y="46" fill="#102a43" font-weight="700" font-size="23">KernelBench 正确率</text><text x="975" y="45" text-anchor="end">昇腾 910B · 198 题 · 每题采样一次</text>
+<path d="M82 312.5 H965" stroke="#d4dfe9"/><text text-anchor="end" x="66" y="317.5">30%</text>
+<path d="M82 237.5 H965" stroke="#d4dfe9"/><text text-anchor="end" x="66" y="242.5">40%</text>
+<path d="M82 162.5 H965" stroke="#d4dfe9"/><text text-anchor="end" x="66" y="167.5">50%</text>
+<path d="M82 87.5 H965" stroke="#d4dfe9"/><text text-anchor="end" x="66" y="92.5">60%</text>
+<polyline fill="none" stroke="#0369a1" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" points="92,284 178,288 264,295 350,223 436,250 522,231 608,261 694,129 780,109 866,129 952,133"/>
+<circle cx="92" cy="284" r="5" fill="#04577d" stroke="white" stroke-width="2"><title>SFT 起点 · 67/198 · 33.8%</title></circle>
+<text x="92" y="267" text-anchor="middle" font-size="16" font-weight="650" fill="#04577d">33.8%</text><text x="92" y="363" text-anchor="middle">SFT</text>
+<circle cx="178" cy="288" r="5" fill="#04577d" stroke="white" stroke-width="2"><title>10 · 66/198 · 33.3%</title></circle>
+<text x="178" y="271" text-anchor="middle" font-size="16" font-weight="650" fill="#04577d">33.3%</text><text x="178" y="363" text-anchor="middle">10</text>
+<circle cx="264" cy="295" r="5" fill="#04577d" stroke="white" stroke-width="2"><title>20 · 64/198 · 32.3%</title></circle>
+<text x="264" y="326" text-anchor="middle" font-size="16" font-weight="650" fill="#04577d">32.3%</text><text x="264" y="363" text-anchor="middle">20</text>
+<circle cx="350" cy="223" r="5" fill="#04577d" stroke="white" stroke-width="2"><title>30 · 83/198 · 41.9%</title></circle>
+<text x="350" y="206" text-anchor="middle" font-size="16" font-weight="650" fill="#04577d">41.9%</text><text x="350" y="363" text-anchor="middle">30</text>
+<circle cx="436" cy="250" r="5" fill="#04577d" stroke="white" stroke-width="2"><title>40 · 76/198 · 38.4%</title></circle>
+<text x="436" y="233" text-anchor="middle" font-size="16" font-weight="650" fill="#04577d">38.4%</text><text x="436" y="363" text-anchor="middle">40</text>
+<circle cx="522" cy="231" r="5" fill="#04577d" stroke="white" stroke-width="2"><title>50 · 81/198 · 40.9%</title></circle>
+<text x="522" y="214" text-anchor="middle" font-size="16" font-weight="650" fill="#04577d">40.9%</text><text x="522" y="363" text-anchor="middle">50</text>
+<circle cx="608" cy="261" r="5" fill="#04577d" stroke="white" stroke-width="2"><title>60 · 73/198 · 36.9%</title></circle>
+<text x="608" y="292" text-anchor="middle" font-size="16" font-weight="650" fill="#04577d">36.9%</text><text x="608" y="363" text-anchor="middle">60</text>
+<circle cx="694" cy="129" r="5" fill="#04577d" stroke="white" stroke-width="2"><title>70 · 108/198 · 54.5%</title></circle>
+<text x="694" y="112" text-anchor="middle" font-size="16" font-weight="650" fill="#04577d">54.5%</text><text x="694" y="363" text-anchor="middle">70</text>
+<circle cx="780" cy="109" r="8" fill="#b54708" stroke="white" stroke-width="2"><title>80 · 113/198 · 57.1%</title></circle>
+<text x="780" y="82" text-anchor="middle" font-size="22" font-weight="650" fill="#b54708">57.1%</text><text x="780" y="363" text-anchor="middle">80</text>
+<circle cx="866" cy="129" r="5" fill="#04577d" stroke="white" stroke-width="2"><title>90 · 108/198 · 54.5%</title></circle>
+<text x="866" y="112" text-anchor="middle" font-size="16" font-weight="650" fill="#04577d">54.5%</text><text x="866" y="363" text-anchor="middle">90</text>
+<circle cx="952" cy="133" r="5" fill="#04577d" stroke="white" stroke-width="2"><title>100 · 107/198 · 54.0%</title></circle>
+<text x="952" y="116" text-anchor="middle" font-size="16" font-weight="650" fill="#04577d">54.0%</text><text x="952" y="363" text-anchor="middle">100</text>
+<text x="522" y="404" text-anchor="middle" font-weight="600">GRPO 训练步数</text>
+</g>
+</svg>
