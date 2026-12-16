@@ -1,0 +1,4 @@
+{"problems": [
+  {"level": "level1", "name": "toy_add", "supported": true},
+  {"level": "level1", "name": "toy_mul", "supported": true}
+]}

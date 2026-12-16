@@ -1,0 +1,4 @@
+{"verdicts": [
+  {"level": "level1", "name": "toy_add", "success": true},
+  {"level": "level1", "name": "toy_mul", "success": false, "error": "numeric mismatch"}
+]}
