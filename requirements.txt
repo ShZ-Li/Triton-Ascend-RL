@@ -1,0 +1,22 @@
+# Python packages this example imports on top of the training image.
+#
+# The heavy stack - torch_npu, triton-ascend, vLLM, vllm-ascend, MindSpeed,
+# Megatron-LM, verl, transformers, numpy - is installed by verl.Dockerfile and
+# pinned there, which is the one place those versions are decided. Installing
+# them again from here would be a second source for the same pin.
+#
+# What is left is what the example's own code imports:
+#   pyzmq   reward/sandbox_reward.py and the sandbox service speak ZMQ
+#   pandas  prepare_rl_data.py writes verl's parquet
+#   pyarrow pandas' parquet engine
+#
+# Floors rather than exact pins: these three are used through long-stable APIs
+# (REQ/REP plus a poller; DataFrame.to_parquet), and the exact build that ships
+# is whatever the image resolves. Run `pip freeze` in the image to capture it.
+pyzmq>=26.0.0
+pandas>=2.0.0
+pyarrow>=15.0.0
+
+# Tests only.
+pytest>=8.0.0
+pytest-asyncio>=0.24.0
